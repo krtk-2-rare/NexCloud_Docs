@@ -41,7 +41,20 @@
           "service-level-agreement"
         ]
       }
-    ]
+    ],
+    "global": {
+      "anchors": [
+        {
+          "anchor": "Network Status",
+          "icon": "wifi",
+          "color": {
+            "light": "#000000",
+            "dark": "#000000"
+          },
+          "href": "https://status.nexcloud.in"
+        }
+      ]
+    }
   },
   "logo": {
     "light": "/images/2.png",
