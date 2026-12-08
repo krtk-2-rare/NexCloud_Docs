@@ -45,6 +45,10 @@
     "global": {
       "anchors": [
         {
+          "anchor": "Billing Panel",
+          "href": "https://cpdash.nexcloud.in"
+        },
+        {
           "anchor": "Network Status",
           "icon": "wifi",
           "color": {
