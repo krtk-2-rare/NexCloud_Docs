@@ -74,46 +74,6 @@
           "introduction",
           "establishment"
         ]
-      },
-      {
-        "group": "Latest Offers",
-        "expanded": true,
-        "pages": [
-          "special-offer"
-        ]
-      },
-      {
-        "group": "Services",
-        "pages": [
-          "our-services",
-          "free-hosting"
-        ]
-      },
-      {
-        "group": "Paid Host",
-        "pages": [
-          "lavalink-control",
-          "server-backups",
-          "manage-database"
-        ]
-      },
-      {
-        "group": "Free Host",
-        "pages": [
-          "claim-free-host",
-          "reset-password",
-          "keep-server-online"
-        ]
-      },
-      {
-        "group": "Guide",
-        "pages": [
-          "account-breach",
-          "enable-two-factor",
-          "change-the-egg-of-a-server",
-          "secure-account",
-          "startup-configuration"
-        ]
       }
     ]
   },
