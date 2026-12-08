@@ -21,51 +21,6 @@
         ]
       }
     ],
-    "global": {
-      "anchors": [
-        {
-          "anchor": "Client Area",
-          "icon": "bags-shopping",
-          "color": {
-            "light": "#000000",
-            "dark": "#000000"
-          },
-          "href": "https://cpdash.nexcloud.in"
-        },
-        {
-          "anchor": "PD Panel",
-          "icon": "bags-shopping",
-          "href": "https://dash.nexcloud.in",
-          "color": {
-            "light": "#000000",
-            "dark": "#000000"
-          }
-        },
-        {
-          "anchor": "GP Panel",
-          "href": "https://gpanel.nexcloud.in",
-          "icon": "bags-shopping"
-        },
-        {
-          "anchor": "FR Panel",
-          "icon": "bags-shopping",
-          "href": "https://panel.nexcloud.in",
-          "color": {
-            "light": "#000000",
-            "dark": "#000000"
-          }
-        },
-        {
-          "anchor": "Status Page",
-          "icon": "bags-shopping",
-          "href": "https://nexcloud.instatus.com",
-          "color": {
-            "light": "#000000",
-            "dark": "#000000"
-          }
-        }
-      ]
-    },
     "groups": [
       {
         "group": "Introduction",
