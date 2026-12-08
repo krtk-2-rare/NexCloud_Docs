@@ -29,6 +29,12 @@
           "introduction",
           "establishment"
         ]
+      },
+      {
+        "group": "Policies",
+        "pages": [
+          "terms-of-service"
+        ]
       }
     ]
   },
