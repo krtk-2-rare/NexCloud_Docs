@@ -33,7 +33,8 @@
       {
         "group": "VPS Guide",
         "pages": [
-          "how-to-access-vps"
+          "how-to-access-vps",
+          "how-to-reset-vps-password"
         ]
       },
       {
