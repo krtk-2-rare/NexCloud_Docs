@@ -1,0 +1,50 @@
+---
+title: "How to Reinstall VPS OS"
+icon:
+  name: "aperture"
+  style: "regular"
+  library: "fontawesome"
+---
+
+> You can install a fresh operating system on your VPS using **Rebuild** in the VirtFusion control panel.
+
+**Warning: reinstalling permanently erases all files, databases and settings on your server.**
+
+## Before you begin
+
+- Download a backup of your important files and databases, and store it outside the server.
+- Note the software and settings you will need to set up again.
+- Keep your VirtFusion panel login ready.
+
+---
+
+## Reinstall the operating system
+
+1. Log in to the VirtFusion control panel.
+2. Select your server, and check its name and IP address carefully.
+3. Click **Rebuild** (some panels show **Reinstall**).
+4. Enter a server name, hostname and timezone if asked.
+5. Choose the operating system and version, for example Ubuntu or Debian.
+6. Select an SSH key or other options if you need them.
+7. Confirm the rebuild and wait for it to finish. This usually takes a few minutes.
+8. Save the new login details shown in the panel or sent to your email.
+
+---
+
+## Connect to your new system
+
+A rebuild usually changes the server’s SSH fingerprint. If you see a **host identification has changed** warning, remove the old entry:
+
+```bash
+ssh-keygen -R YOUR_SERVER_IP
+
+ssh root@YOUR_SERVER_IP
+```
+
+In Termius, delete the old entry under **Known Hosts**, update the password in your host settings, then connect again.
+
+On Ubuntu or Debian, install updates:
+
+```bash
+apt update && apt upgrade -y
+```
