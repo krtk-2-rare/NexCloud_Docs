@@ -3,7 +3,7 @@
   "theme": "aspen",
   "name": "NexCloud",
   "colors": {
-    "primary": "#FFC100",
+    "primary": "#000000",
     "light": "#ffffff",
     "dark": "#000000"
   },
