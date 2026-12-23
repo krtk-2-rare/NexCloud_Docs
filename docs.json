@@ -31,6 +31,12 @@
         ]
       },
       {
+        "group": "VPS Guide",
+        "pages": [
+          "how-to-access-vps"
+        ]
+      },
+      {
         "group": "Policies",
         "pages": [
           "terms-of-service",
@@ -120,5 +126,5 @@
   "interaction": {
     "drilldown": true
   },
-  "version": 2
+  "version": 1
 }

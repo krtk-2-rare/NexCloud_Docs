@@ -1,0 +1,75 @@
+---
+title: "How to Access VPS"
+---
+
+> This guide shows you how to connect to your new Linux VPS using SSH, secure it, and run your first updates. It takes about 10 minutes.
+
+### Before you begin
+
+Find these details in your welcome email or control panel:
+
+- **IP address** of your server (for example, `203.0.113.10`)
+- **Username** (usually `root`)
+- **Password** or SSH key
+- **SSH port** (usually `22`)
+
+> In the commands below, replace `YOUR_SERVER_IP` with your server’s IP address. If your username or port is different, use yours.
+
+---
+
+## Connect with Termius
+
+Termius is an SSH app for Windows, macOS, Linux, Android and iOS. It can save your server details, so you do not have to type commands each time.
+
+1. Download Termius from [termius.com](https://termius.com) or your phone’s app store, then open it.
+2. Go to **Hosts** and select **New Host**.
+3. In **Address** (or hostname), enter your server’s IP address.
+4. Enter your SSH port (usually `22`), username (usually `root`) and password.
+5. Save the host, then double-click it on a computer or tap it on a phone.
+6. On the first connection, check the fingerprint if your control panel shows it, then accept it to continue.
+
+You are connected when you see a prompt like `root@your-server:~#`.
+
+**Using an SSH key?** Import your private key in **Keychain**, then select it in the host settings instead of entering a password.
+
+---
+
+## Connect from Windows
+
+Windows 10 and 11 usually include an SSH client. Open **PowerShell** or **Windows Terminal** and run:
+
+```bash
+ssh root@YOUR_SERVER_IP
+```
+
+If your port is not 22, run:
+
+```bash
+ssh -p PORT root@YOUR_SERVER_IP
+```
+
+---
+
+## Connect from macOS or Linux
+
+Open **Terminal** and run:
+
+```bash
+ssh root@YOUR_SERVER_IP
+```
+
+To log in with a private key file:
+
+```bash
+ssh -i /path/to/private_key root@YOUR_SERVER_IP
+```
+
+---
+
+## Your first login
+
+1. The first time you connect, SSH asks you to confirm the server’s fingerprint. Compare it with the one in your control panel if it is shown, then type `yes`.
+2. Enter your password. Nothing appears on screen while you type; this is normal.
+3. If you are asked to set a new password, enter the current one, then the new one twice.
+
+You are connected when you see a prompt like `root@your-server:~#`.
