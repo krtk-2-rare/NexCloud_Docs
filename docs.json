@@ -100,5 +100,6 @@
   },
   "interaction": {
     "drilldown": true
-  }
+  },
+  "version": 2
 }
