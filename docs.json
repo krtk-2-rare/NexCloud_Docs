@@ -45,9 +45,31 @@
     "global": {
       "anchors": [
         {
+          "anchor": "PD Panel",
+          "icon": "00",
+          "color": {
+            "light": "#000000",
+            "dark": "#000000"
+          },
+          "href": "https://dash.nexcloud.in"
+        },
+        {
+          "anchor": "VPS Panel",
+          "icon": "tower-control",
+          "color": {
+            "light": "#000000",
+            "dark": "#000000"
+          },
+          "href": "https://vps.nexcloud.in"
+        },
+        {
           "anchor": "Billing Panel",
           "href": "https://cpdash.nexcloud.in",
-          "icon": "cart-arrow-down"
+          "icon": "cart-arrow-down",
+          "color": {
+            "light": "#000000",
+            "dark": "#000000"
+          }
         },
         {
           "anchor": "Network Status",
