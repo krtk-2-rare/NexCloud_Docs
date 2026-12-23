@@ -46,7 +46,8 @@
       "anchors": [
         {
           "anchor": "Billing Panel",
-          "href": "https://cpdash.nexcloud.in"
+          "href": "https://cpdash.nexcloud.in",
+          "icon": "cart-arrow-down"
         },
         {
           "anchor": "Network Status",
