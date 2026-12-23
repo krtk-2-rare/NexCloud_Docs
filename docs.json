@@ -46,7 +46,6 @@
       "anchors": [
         {
           "anchor": "PD Panel",
-          "icon": "00",
           "color": {
             "light": "#000000",
             "dark": "#000000"
@@ -55,7 +54,6 @@
         },
         {
           "anchor": "VPS Panel",
-          "icon": "tower-control",
           "color": {
             "light": "#000000",
             "dark": "#000000"
@@ -65,7 +63,6 @@
         {
           "anchor": "Billing Panel",
           "href": "https://cpdash.nexcloud.in",
-          "icon": "cart-arrow-down",
           "color": {
             "light": "#000000",
             "dark": "#000000"
@@ -73,7 +70,6 @@
         },
         {
           "anchor": "Network Status",
-          "icon": "wifi",
           "color": {
             "light": "#000000",
             "dark": "#000000"
